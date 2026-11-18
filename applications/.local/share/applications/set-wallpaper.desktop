@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Set as wallpaper
+Comment=Set the image as the desktop background with feh
+Exec=feh --bg-fill %f
+Icon=preferences-desktop-wallpaper
+MimeType=image/jpeg;image/png;

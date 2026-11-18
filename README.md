@@ -25,12 +25,13 @@ Generated files are gitignored. Everything that wires tinty to the apps is in `t
 - Or: `tinty apply base16-gruvbox-dark-hard` (`tinty list` shows all names).
 - Apply the new i3 colours with `$mod+Shift+r`. Windows that are already open keep their old colours.
 - `$mod+Shift+b` only changes the wallpaper.
+- Any image: right-click it in the file manager, Open With, "Set as wallpaper" (runs `feh --bg-fill`; `feh` saves it to `~/.fehbg`, which the i3 autostart restores).
 
 ### Setup on a new machine
 
 ```sh
 cargo install tinty --locked
-stow tinty alacritty polybar rofi i3 dunst eww
+stow tinty alacritty polybar rofi i3 dunst eww applications
 tinty sync                              # downloads schemes and app templates
 tinty apply base16-catppuccin-mocha
 ```
